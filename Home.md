@@ -7,6 +7,7 @@ The objective of this project is to demonstrate how pings may affect CPU perform
 2. Use hping3 on machine A to hit machine B for 1 hour
 3. Keep running mpstat for 20 minutes to collect data on CPU behavior
 4. Repeat 3 times
+
 ### Variables
 #### Independent Variables
 #### Dependent Variables
@@ -19,6 +20,7 @@ The objective of this project is to demonstrate how pings may affect CPU perform
 2. Use hping3 on machine A to hit machine B for 1 hour at packet size 64, 32800, 65536
 3. Keep running mpstat for 20 minutes to collect data on CPU behavior
 4. Repeat 3 times EACH
+
 ### Variables
 #### Independent Variables
 #### Dependent Variables
@@ -31,6 +33,7 @@ The objective of this project is to demonstrate how pings may affect CPU perform
 2. Use metasploit on machine A to hit machine B for 1 hour
 3. Keep running mpstat for 20 minutes to collect data on CPU behavior
 4. Repeat 3 times
+
 ### Variables
 #### Independent Variables
 #### Dependent Variables
